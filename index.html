@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagepop · Comic and manga reader for Android</title>
+<meta name="description" content="Pagepop is a comic and manga reader for Android. Read CBZ, CBR, PDF and EPUB with two-page spreads, guided panel view and a page turn that feels like paper.">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:title" content="Pagepop · Comic and manga reader for Android">
+<meta property="og:description" content="Read CBZ, CBR, PDF and EPUB with spreads, guided panels and a page turn that feels like paper.">
+<meta property="og:image" content="icon.png">
+<style>
+  @font-face {
+    font-family: "Archivo Black";
+    src: url("archivo-black.woff") format("woff");
+    font-display: swap;
+  }
+  :root {
+    --yellow: #FFC93C;
+    --dot: #F4A72C;
+    --ink: #1D1B1A;
+    --paper: #FFFFFF;
+    --sky: #9AD7F2;
+    --red: #E8412C;
+    --display: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font: 17px/1.55 var(--body);
+    background-color: var(--yellow);
+    background-image: radial-gradient(var(--dot) 22%, transparent 24%);
+    background-size: 18px 18px;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  /* Hero */
+  .hero { padding: 56px 0 40px; display: grid; grid-template-columns: auto 1fr; gap: 36px; align-items: center; }
+  .hero img {
+    width: 168px; height: 168px; border-radius: 38px;
+    border: 4px solid var(--ink); box-shadow: 8px 8px 0 var(--ink);
+    transform: rotate(-4deg); background: var(--yellow);
+  }
+  h1 {
+    font-family: var(--display); font-weight: 400;
+    font-size: clamp(56px, 10vw, 104px); line-height: .9; letter-spacing: -1px;
+    margin: 0 0 14px;
+    color: var(--paper);
+    -webkit-text-stroke: 3px var(--ink);
+    paint-order: stroke fill;
+    text-shadow: 6px 6px 0 var(--ink);
+  }
+  .tagline {
+    display: inline-block; margin: 0 0 18px;
+    font-family: var(--display); font-size: clamp(18px, 2.6vw, 24px); line-height: 1.2;
+    background: var(--paper); border: 3px solid var(--ink); border-radius: 14px;
+    padding: 10px 16px; box-shadow: 4px 4px 0 var(--ink);
+  }
+  .lead { max-width: 560px; margin: 0 0 22px; font-size: 18px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--display); font-size: 16px; letter-spacing: .3px;
+    background: var(--ink); color: var(--paper);
+    padding: 12px 18px; border-radius: 12px; text-decoration: none;
+  }
+  .badge b { color: var(--yellow); font-weight: 400; }
+
+  /* Feature panels */
+  .panels {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    background: var(--ink); padding: 16px; border-radius: 16px;
+    margin: 8px 0 48px;
+  }
+  .panel { background: var(--paper); border-radius: 6px; padding: 22px 22px 20px; }
+  .panel:nth-child(2) { background: var(--sky); }
+  .panel:nth-child(6) { background: var(--red); color: var(--paper); }
+  .panel h2 { font-family: var(--display); font-weight: 400; font-size: 21px; line-height: 1.15; margin: 0 0 8px; }
+  .panel p { margin: 0; font-size: 16px; }
+
+  footer {
+    background: var(--ink); color: var(--paper);
+    padding: 26px 0; font-size: 15px;
+  }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; justify-content: space-between; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+  footer a { color: var(--yellow); text-underline-offset: 3px; }
+  .maker { font-family: var(--display); letter-spacing: .3px; }
+
+  @media (max-width: 820px) {
+    .panels { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .hero { grid-template-columns: 1fr; gap: 26px; padding-top: 40px; text-align: left; }
+    .hero img { width: 120px; height: 120px; border-radius: 28px; }
+    .panels { grid-template-columns: 1fr; padding: 12px; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+  <section class="hero">
+    <img src="icon.png" alt="Pagepop app icon" width="168" height="168">
+    <div>
+      <h1>Pagepop</h1>
+      <p class="tagline">The comic &amp; manga reader for Android</p>
+      <p class="lead">Open your CBZ, CBR, PDF and EPUB comics and just read. Two-page spreads, manga mode, guided panel view and a page turn that follows your finger like real paper.</p>
+      <span class="badge"><b>★</b> Coming soon to Google Play</span>
+    </div>
+  </section>
+
+  <section class="panels" aria-label="Features">
+    <div class="panel">
+      <h2>Every format</h2>
+      <p>CBZ, CBR, ZIP, PDF, EPUB and WebP, opened straight from your own folders.</p>
+    </div>
+    <div class="panel">
+      <h2>Read your way</h2>
+      <p>Left to right, right to left for manga, two-page spreads or one long vertical scroll.</p>
+    </div>
+    <div class="panel">
+      <h2>Guided panels</h2>
+      <p>Step through a page one panel at a time. Perfect on a phone.</p>
+    </div>
+    <div class="panel">
+      <h2>Feels like paper</h2>
+      <p>A page curl that follows your finger, with a page sound you can turn on or off.</p>
+    </div>
+    <div class="panel">
+      <h2>Made for foldables</h2>
+      <p>Unfold your phone and the reader opens into a two-page spread on its own.</p>
+    </div>
+    <div class="panel">
+      <h2>Never mid-story</h2>
+      <p>No account, works offline, and the one small ad stays on the library screen. A £1.99 coffee removes it.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="maker">Made by Jack</span>
+    <nav>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:pagepop.app@gmail.com">pagepop.app@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
